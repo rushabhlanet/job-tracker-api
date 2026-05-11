@@ -153,6 +153,7 @@ export const remove = asyncHandler(async (req: Request, res: Response) => {
 
   await Application.deleteOne({ _id: req.params.id });
   await StatusHistory.deleteMany({ application: req.params.id });
+  await Reminder.deleteMany({ application: req.params.id })
   
 
   res.status(200).json({
