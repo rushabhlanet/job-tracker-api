@@ -57,7 +57,6 @@ A robust RESTful API built with Node.js, Express, and TypeScript to help users t
 - `npm run dev`: Starts the development server with hot-reload using `tsx`.
 - `npm run build`: Compiles the TypeScript code to the `dist` folder.
 - `npm run start`: Starts the compiled production server.
-- `npm run test`: Runs the test suite using Jest.
 
 ## 📖 API Documentation
 
