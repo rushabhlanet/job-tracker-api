@@ -12,11 +12,10 @@ const storage = multer.diskStorage({
     if (!fs.existsSync(uploadPath)) {
       fs.mkdirSync(uploadPath, { recursive: true });
     }
-    
     cb(null, uploadPath);
   },
   filename: (_req, file, cb) => {
-    const uniqueSuffix = Date.now() + path.extname(file.originalname);
+    const uniqueSuffix = `${Date.now()}-${file.originalname}`;
     cb(null, uniqueSuffix);
   },
 });

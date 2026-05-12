@@ -362,9 +362,9 @@ router.post('/:id/status', changeStatusRules, validate, applicationController.ch
  *         multipart/form-data:
  *           schema:
  *             type: object
- *             required: [file]
+ *             required: [folder]
  *             properties:
- *               file:
+ *               folder:
  *                 type: string
  *                 format: binary
  *                 description: PDF or Word document, max 5MB
@@ -387,6 +387,6 @@ router.post('/:id/status', changeStatusRules, validate, applicationController.ch
  *       404:
  *         description: Application not found
  */
-router.post('/:id/resume', upload.single('file'), applicationController.uploadResume);
+router.post('/:id/resume', upload.single('folder'), applicationController.uploadResume);
 
 export default router;
